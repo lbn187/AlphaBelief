@@ -17,7 +17,7 @@ This repository hosts the paper's figures and match videos. No source code is in
 
 ## Match videos
 
-Four hands from the 12,000-hand match against two GPI top-100 professionals, replayed in real time on the AlphaBelief table viewer. Hole cards are shown face up. Seats are labelled by position — SB (small blind), BB (big blind), LJ (lojack), HJ (hijack), CO (cutoff), BTN (button) — and the professional's seat is marked in gold with a `PRO` badge; the other five seats are copies of AlphaBelief. Amounts are in big blinds (bb). The right-hand panel shows the current action and the most recent actions; at the end, the winner is outlined in green and each player's net result is shown.
+Four hands from the 12,000-hand match against two GPI top-100 professionals, replayed in real time on the AlphaBelief table viewer. Hole cards are shown face up. Seats are labelled by position — SB (small blind), BB (big blind), LJ (lojack), HJ (hijack), CO (cutoff), BTN (button) — and the professional's seat is marked in gold with a `PRO` badge; the other five seats are copies of AlphaBelief. Amounts are in big blinds (bb). The right-hand panel shows the current action and the most recent actions; at the end, the winner is outlined in green and each player's net result is shown. Each hand is shown below as an inline GIF preview and as an MP4 at 1440×900 in [`videos/`](videos).
 
 ### 1. Large ante — a 414 bb pot decided on the flop
 
